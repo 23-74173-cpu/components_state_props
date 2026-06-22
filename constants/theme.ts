@@ -1,8 +1,3 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
 import { Platform } from 'react-native';
 
 const tintColorLight = '#0a7ea4';
@@ -29,13 +24,9 @@ export const Colors = {
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
@@ -51,3 +42,66 @@ export const Fonts = Platform.select({
     mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
   },
 });
+
+export interface Theme {
+  background: string;
+  containerBg: string;
+  containerBorder: string;
+  containerShadow: string;
+  cardBg: string;
+  cardShadow: string;
+  countText: string;
+  countAccent: string;
+  toggleTrack: string;
+  toggleThumb: string;
+  bannerBg: string;
+  bannerText: string;
+  addButtonBg: string;
+  addButtonPressedBg: string;
+  minusButtonBg: string;
+  minusButtonPressedBg: string;
+  resetButtonBg: string;
+  resetButtonPressedBg: string;
+}
+
+export const lightTheme: Theme = {
+  background: '#F4F6F9',
+  containerBg: '#FFFFFF',
+  containerBorder: '#D97706',
+  containerShadow: '#D97706',
+  cardBg: '#FFFFFF',
+  cardShadow: '#1E293B',
+  countText: '#1E293B',
+  countAccent: '#0D9488',
+  toggleTrack: '#CBD5E1',
+  toggleThumb: '#FFFFFF',
+  bannerBg: '#2D6A4F',
+  bannerText: '#FFFFFF',
+  addButtonBg: '#7C3AED',
+  addButtonPressedBg: '#6D28D9',
+  minusButtonBg: '#BE123C',
+  minusButtonPressedBg: '#9F1239',
+  resetButtonBg: '#64748B',
+  resetButtonPressedBg: '#475569',
+};
+
+export const darkTheme: Theme = {
+  background: '#0F172A',
+  containerBg: '#1E293B',
+  containerBorder: '#B45309',
+  containerShadow: '#B45309',
+  cardBg: '#1E293B',
+  cardShadow: '#000000',
+  countText: '#F1F5F9',
+  countAccent: '#2DD4BF',
+  toggleTrack: '#475569',
+  toggleThumb: '#F1F5F9',
+  bannerBg: '#2D6A4F',
+  bannerText: '#FFFFFF',
+  addButtonBg: '#8B5CF6',
+  addButtonPressedBg: '#7C3AED',
+  minusButtonBg: '#FB7185',
+  minusButtonPressedBg: '#F43F5E',
+  resetButtonBg: '#94A3B8',
+  resetButtonPressedBg: '#64748B',
+};
